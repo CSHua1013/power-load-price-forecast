@@ -1,0 +1,7 @@
+# Python 3.12, CPU only. Versions used to verify the app and project scripts.
+altair==5.0.1
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.8.0
+scipy==1.13.1
+streamlit==1.37.1

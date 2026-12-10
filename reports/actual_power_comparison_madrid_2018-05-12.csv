@@ -1,0 +1,7 @@
+metric,04:00,21:00,difference_21_minus_04
+Actual electricity price (EUR/MWh),61.96,46.6,-15.36
+Actual total load (MW),23431.0,33340.0,9909.0
+Actual onshore wind output (MW),4021.0,5469.0,1448.0
+Actual solar output (MW),49.0,20.0,-29.0
+Wind and solar output (MW),4070.0,5489.0,1419.0
+Net load (MW),19361.0,27851.0,8490.0

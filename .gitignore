@@ -1,0 +1,101 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.tox/
+.nox/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets and arbitrary data exports
+data/raw/**
+data/interim/**
+data/processed/**
+data/external/**
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.xlsx
+*.xls
+*.zip
+*.gz
+*.7z
+
+# Published analysis, evaluation, and teaching case results
+!/reports/actual_power_comparison_madrid_2018-05-12.csv
+!/reports/actual_price_by_madrid_hour.csv
+!/reports/daily_actual_price_spread_madrid_04_21.csv
+!/reports/daily_dispatch_backtest_2017.csv
+!/reports/daily_dispatch_backtest_2018.csv
+!/reports/dispatch_replay_2017-12-30.csv
+!/reports/evening_price_load_summary.csv
+!/reports/evening_price_reversal_days.csv
+!/reports/feasible_dispatch_reconciliation_2017-12-30.csv
+!/reports/linear_price_model_2017.csv
+!/reports/linear_price_model_2018.csv
+!/reports/price_baseline_comparison_2017.csv
+!/reports/simulated_generation_offer_2017-01-01.csv
+!/reports/simulated_incremental_clearing_2017-01-01.csv
+!/reports/simulated_incremental_clearing_2017-12-30.csv
+!/reports/single_day_dispatch_backtest_2017.csv
+!/reports/weekly_price_baseline_2017.csv
+
+# Trained model artifacts
+!models/.gitkeep
+models/*.pkl
+models/*.joblib
+models/*.txt
+models/*.json
+models/*.bin
+models/*.model
+
+# Streamlit / secrets
+.streamlit/secrets.toml
+.env
+.env.*
+.envrc
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs and local reports
+logs/
+*.log
+/reports/figures/*.png
+/reports/figures/*.jpg
+/reports/figures/*.svg
+!/reports/figures/actual_price_by_madrid_hour.png

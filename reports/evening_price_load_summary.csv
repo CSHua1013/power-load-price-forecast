@@ -1,0 +1,3 @@
+price_group,price_days,complete_load_pair_days,missing_load_pair_days,missing_0400_days,missing_2100_days,evening_load_higher_days,evening_load_higher_pct
+evening_price_higher,1453,1452,1,0,1,1452,100.000000
+evening_price_lower,8,8,0,0,0,8,100.000000

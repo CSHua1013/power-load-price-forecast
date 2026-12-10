@@ -1,0 +1,14 @@
+{
+  "training_years": [
+    2015,
+    2016
+  ],
+  "training_samples": 16852,
+  "intercept_eur_per_mwh": 5.248569231537644,
+  "coefficients_by_feature": {
+    "price_7d_eur_per_mwh": 0.4992518488248047,
+    "price_14d_eur_per_mwh": 0.13518557192549918,
+    "price_21d_eur_per_mwh": 0.11786893983773121,
+    "price_28d_eur_per_mwh": 0.15081318987528336
+  }
+}
